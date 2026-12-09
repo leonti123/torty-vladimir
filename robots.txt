@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tortyvladimir.ru/sitemap.xml
