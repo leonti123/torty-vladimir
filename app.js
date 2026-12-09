@@ -119,7 +119,7 @@ const d1 = new Date(); d1.setDate(d1.getDate() + 1);
 $("#fWhen").min = d1.toISOString().slice(0, 10);
 
 /* ---------- lead form ---------- */
-const LEAD_URL = "https://script.google.com/macros/s/AKfycby3_mdaCfx-Kv0MWD1RiwXnmTO47GtAS9zrH0WZsPcyeEGYHIRrXQjAU_EtMCfIypOW/exec";
+const LEAD_URL = "https://script.google.com/macros/s/AKfycbzPXGex53sgAVLuNp7mYipoK944wvs2BK1wxyhA-SEtI908q1mdBFailfuABNsNfXI/exec";
 const sent = $("#sent"), failed = $("#failed"), sendBtn = form.querySelector('[type="submit"]');
 form.addEventListener("input", e => { if (e.target.setCustomValidity) e.target.setCustomValidity(""); sent.hidden = failed.hidden = true; });
 form.addEventListener("submit", async e => {
